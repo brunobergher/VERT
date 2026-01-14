@@ -1,0 +1,10 @@
+version: '1.0'
+
+port: 3000
+
+commands:
+  - name: Install prerequisites
+    run: bun i
+
+  - name: Start web server
+    run: nohup bun dev > /tmp/web-dev.log 2>&1 &
